@@ -96,6 +96,7 @@ Updated Comprehensive List of Resources that I use while learning Japanese <br>
 - [SuperNative](https://supernative.tv/) - Listening Practice from Japanese Movies
 - [Bilinguis](http://bilinguis.com/) - Free Bilingual Books (EN - JP)
 - [Tadoku](https://tadoku.org/japanese/en/free-books-en/) - Free Japanese Books for learning
+- [JLPT Read](https://jlptread.com/articles) - Graded Japanese reading stories (N5–N1) with furigana toggle, audio narration, tap-to-lookup dictionary, plus free kanji stroke-order & furigana tools (Web & [iOS](https://apps.apple.com/app/id6831105301))
 - [ClozeMaster](https://www.clozemaster.com/) - Gamify Japanese Learning
 - [YouGlish](https://youglish.com/japanese) - Practice Japanese Pronounciation and find specific words on Japanese Youtube Videos
 - [Subs2srs](https://subs2srs.sourceforge.net/) - Japanese Text Analysis Tool, Easily make anki cards from videos
